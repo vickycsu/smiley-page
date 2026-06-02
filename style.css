@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  font-family: sans-serif;
+}
+
+.scene {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.face {
+  width: 200px;
+  height: 200px;
+  background: #ffd93d;
+  border-radius: 50%;
+  border: 6px solid #f4a000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.eyes {
+  display: flex;
+  gap: 40px;
+}
+
+.eye {
+  width: 26px;
+  height: 26px;
+  background: #333;
+  border-radius: 50%;
+  position: relative;
+}
+
+.eye::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+}
+
+.mouth {
+  width: 90px;
+  height: 45px;
+  border: 6px solid #333;
+  border-top: none;
+  border-radius: 0 0 50px 50px;
+}
+
+.caption {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #7b3f00;
+  letter-spacing: 2px;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-16px); }
+}
